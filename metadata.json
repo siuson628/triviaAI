@@ -1,0 +1,7 @@
+{
+  "name": "TriviaAI: Personality Edition",
+  "description": "A high-stakes trivia game featuring AI hosts with customizable personalities, powered by Gemini Live and Google Search for the most up-to-date challenges.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
